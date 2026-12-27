@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Digbijoy Labs: Production Incident Dispatch</title>
+    <link>https://digbijoylabs.github.io/incident-podcast/</link>
+    <atom:link href="https://digbijoylabs.github.io/incident-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <copyright>Copyright 2026 Digbijoy Labs</copyright>
+    <itunes:author>Digbijoy Labs (Jay Thorne &amp; Victor Brooks)</itunes:author>
+    <description>Concise 60-second systems architecture post-mortems covering ISO 8583 and ISO 20022 payment rails, AI agent financial safety benchmarks, IBM Z COBOL COMP-3 mainframe bridges, and global AI compute bottlenecks. AI-narrated technical audio series by Digbijoy Labs.</description>
+    <itunes:owner>
+      <itunes:name>Digbijoy Labs</itunes:name>
+      <itunes:email>contact@digbijoylabs.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://digbijoylabs.github.io/incident-podcast/cover.png"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Sun, 27 Dec 2026 07:08:15 GMT</lastBuildDate>
+    <item>
+      <title>EP 01: We Gave 6 AI Models a $25,000 Bank Wire After HTTP 500 — 100% Sent It Twice</title>
+      <description>Empirical findings from Double-Charge Bench v1.1 across 4 labs and the 1-line OUTCOME UNKNOWN tool error contract that cut unsafe double-wires from 100% to 0%. MIT repo: https://github.com/digbijoylabs/double-charge-bench | Book: Beyond the Prompt (Jay Thorne). Note: AI-narrated audio dispatch.</description>
+      <guid isPermaLink="false">digbijoylabs-dispatch-ep01</guid>
+      <pubDate>Sun, 20 Dec 2026 05:40:00 GMT</pubDate>
+      <enclosure url="https://digbijoylabs.github.io/incident-podcast/episodes/01_double_charge_bench_v2.mp3" length="900848" type="audio/mpeg"/>
+      <itunes:duration>00:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+    </item>
+    <item>
+      <title>EP 02: A Card Tap Takes 400ms — Why Does Moving Money Still Take 2 Days?</title>
+      <description>Inside the 6-hop ISO 8583 authorization flow, timeout-after-commit 0420 reversal storms, and T+2 settlement lag. Free simulator: https://digbijoylabs.github.io/anatomy-of-a-payment/ | Book: The Physics of Payments (Jay Thorne, $0.99 Boxing Week Kindle Deal through Dec 31: https://www.amazon.com/dp/B0HSFWVZ99). Note: AI-narrated audio dispatch.</description>
+      <guid isPermaLink="false">digbijoylabs-dispatch-ep02</guid>
+      <pubDate>Mon, 21 Dec 2026 05:40:00 GMT</pubDate>
+      <enclosure url="https://digbijoylabs.github.io/incident-podcast/episodes/02_card_tap_400ms_v2.mp3" length="728648" type="audio/mpeg"/>
+      <itunes:duration>00:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>2</itunes:episode>
+    </item>
+    <item>
+      <title>EP 03: Why AI Rewrites of COBOL COMP-3 Silently Corrupt Bank Ledgers</title>
+      <description>How binary IEEE-754 float drift and ignored EBCDIC sign nibbles (0xC/0xD/0xF) break end-of-day reconciliation. Free MCP validator: https://github.com/digbijoylabs/systems-mcp | Book: The Iron-Silicon Bridge (Jay Thorne). Note: AI-narrated audio dispatch.</description>
+      <guid isPermaLink="false">digbijoylabs-dispatch-ep03</guid>
+      <pubDate>Tue, 22 Dec 2026 05:40:00 GMT</pubDate>
+      <enclosure url="https://digbijoylabs.github.io/incident-podcast/episodes/03_cobol_comp3_v2.mp3" length="790506" type="audio/mpeg"/>
+      <itunes:duration>00:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>3</itunes:episode>
+    </item>
+    <item>
+      <title>EP 04: The Single-Node Monopoly Behind Every Frontier AI Cluster (ASML EUV)</title>
+      <description>Physical concentration across EUV lithography and optics measured via HHI in the 2026 Global AI Chokepoints Dataset: https://github.com/digbijoylabs/ai-chokepoints-dataset | Book: The Sovereign Illusion (Victor Brooks). Note: AI-narrated audio dispatch.</description>
+      <guid isPermaLink="false">digbijoylabs-dispatch-ep04</guid>
+      <pubDate>Wed, 23 Dec 2026 05:40:00 GMT</pubDate>
+      <enclosure url="https://digbijoylabs.github.io/incident-podcast/episodes/04_asml_euv_monopoly_v2.mp3" length="616217" type="audio/mpeg"/>
+      <itunes:duration>00:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>4</itunes:episode>
+    </item>
+    <item>
+      <title>EP 05: Why HBM3e Packaging and Grid Power Beat Software Optimizations</title>
+      <description>Memory bandwidth walls, CoWoS advanced packaging bottlenecks, and multi-year substation transformer lead times. Book: The Sovereign Illusion (Victor Brooks) — https://digbijoylabs.com/books/the-sovereign-illusion/. Note: AI-narrated audio dispatch.</description>
+      <guid isPermaLink="false">digbijoylabs-dispatch-ep05</guid>
+      <pubDate>Thu, 24 Dec 2026 05:40:00 GMT</pubDate>
+      <enclosure url="https://digbijoylabs.github.io/incident-podcast/episodes/05_hbm3e_memory_wall_v2.mp3" length="520923" type="audio/mpeg"/>
+      <itunes:duration>00:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>5</itunes:episode>
+    </item>
+    <item>
+      <title>EP 06: Why Tool-Calling AI Agent Loops Quietly Fail After Turn 5</title>
+      <description>Separating conversational context from deterministic execution state and hard pre-call circuit breakers. Book: Beyond the Prompt (Jay Thorne) — https://digbijoylabs.com/books/beyond-the-prompt/. Note: AI-narrated audio dispatch.</description>
+      <guid isPermaLink="false">digbijoylabs-dispatch-ep06</guid>
+      <pubDate>Fri, 25 Dec 2026 05:40:00 GMT</pubDate>
+      <enclosure url="https://digbijoylabs.github.io/incident-podcast/episodes/06_agent_loop_turn5_v2.mp3" length="581109" type="audio/mpeg"/>
+      <itunes:duration>00:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>6</itunes:episode>
+    </item>
+    <item>
+      <title>EP 07: The Cross-Border Nostro Liquidity Trap — Why Sovereign Money Never Crosses Borders</title>
+      <description>How correspondent banking prefunding locks corporate treasury capital and how PvP / ISO 20022 pacs.008 rails change liquidity physics. Book: The Physics of Payments (Jay Thorne) — https://www.amazon.com/dp/B0HSFWVZ99. Note: AI-narrated audio dispatch.</description>
+      <guid isPermaLink="false">digbijoylabs-dispatch-ep07</guid>
+      <pubDate>Sat, 26 Dec 2026 05:40:00 GMT</pubDate>
+      <enclosure url="https://digbijoylabs.github.io/incident-podcast/episodes/07_nostro_liquidity_trap_v2.mp3" length="522595" type="audio/mpeg"/>
+      <itunes:duration>00:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>7</itunes:episode>
+    </item>
+    <item>
+      <title>EP 08: Zero-Downtime Mainframe Cutover Using Bit-Exact CICS Shadow Ledgers</title>
+      <description>Why banks run parallel shadow ledgers with EXEC CICS SYNCPOINT parity gates and 4HRA MSU cost tracking before cutting over. Book: The Iron-Silicon Bridge (Jay Thorne) — https://digbijoylabs.com/books/the-iron-silicon-bridge/. Note: AI-narrated audio dispatch.</description>
+      <guid isPermaLink="false">digbijoylabs-dispatch-ep08</guid>
+      <pubDate>Sun, 27 Dec 2026 05:40:00 GMT</pubDate>
+      <enclosure url="https://digbijoylabs.github.io/incident-podcast/episodes/08_cics_shadow_ledger_v2.mp3" length="634608" type="audio/mpeg"/>
+      <itunes:duration>00:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>8</itunes:episode>
+    </item>
+  </channel>
+</rss>
